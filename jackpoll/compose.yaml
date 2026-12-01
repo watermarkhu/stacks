@@ -210,7 +210,7 @@ services:
 
   # Internal only; catches outgoing mail. Replace with real SMTP via MAIL_* in .env.
   mailpit:
-    image: axllent/mailpit:latest@sha256:23a2ef85bc50853ab3093645d1d64679afd8887e89da5e48a88940c172591a4e
+    image: axllent/mailpit:latest@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
     restart: unless-stopped
     logging: *default-logging
     networks:
