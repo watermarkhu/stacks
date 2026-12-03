@@ -56,7 +56,7 @@ services:
       - proxy
 
   prowlarr:
-    image: lscr.io/linuxserver/prowlarr:latest@sha256:45117ba8439e2337a92ffe38a451a4dafc0be771754d05d88cdf102419d09646
+    image: lscr.io/linuxserver/prowlarr:latest@sha256:5411875d60114c4cedeb0a681b531da790b22e1901d7b15563a742dccea6e628
     container_name: prowlarr
     environment:
       - TZ=Europe/Amsterdam
