@@ -6,7 +6,7 @@ x-logging: &default-logging
 
 services:
   qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent:latest@sha256:afed7399d0f336ee22d6d011b3c8c50a44e3810f0af6e3c4083d79e566f1677a
+    image: lscr.io/linuxserver/qbittorrent:latest@sha256:bed7ec2b4268d7a904c864440a78c18ecc53e6b7e054413e9d1c99afb8c7f163
     container_name: qbittorrent
     environment:
       - TZ=Europe/Amsterdam
