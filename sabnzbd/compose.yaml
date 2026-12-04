@@ -6,7 +6,7 @@ x-logging: &default-logging
 
 services:
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:latest@sha256:d225bbab93f54784c115a3b1d89711e469b1969c9f32aa6ebb11fb03b5804431
+    image: lscr.io/linuxserver/sabnzbd:latest@sha256:a3f7aef32b8c534b85ebe4880423c2c9d783f0b23be8402c6c9593779bf44b52
     container_name: sabnzbd
     environment:
       - TZ=Europe/Amsterdam
