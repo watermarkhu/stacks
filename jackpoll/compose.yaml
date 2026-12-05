@@ -195,7 +195,7 @@ services:
       - internal
 
   redis:
-    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    image: redis:8-alpine@sha256:cce4ac3b0869ce89ce9e94fab437f323cf825e1fb66c42d4388f3068b94a46e1
     restart: unless-stopped
     logging: *default-logging
     command: ["redis-server", "--save", "", "--appendonly", "no"]
