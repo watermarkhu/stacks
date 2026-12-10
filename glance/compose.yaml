@@ -27,7 +27,7 @@ services:
 
   # Editor for the Glance config, served at glance.local.watermarkhu.nl/edit/
   code-server:
-    image: lscr.io/linuxserver/code-server:latest@sha256:e4769159909a5e16b886cd9a04dbc31022adc69d87fe487a290b176403e657ab
+    image: lscr.io/linuxserver/code-server:latest@sha256:d3501ed68e463a6a30ab074d755ea267e0b69b1fc47f0a761f8da46da8a432ec
     container_name: code-server
     environment:
       - PUID=0
