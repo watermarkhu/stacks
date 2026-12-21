@@ -61,7 +61,7 @@ services:
       - internal
 
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/jackpoll-org/backend:latest@sha256:6f4928f79e4fe38ec57dfa8574c04be8f64838c9a231565de1fc575ca40f76a0}
+    image: ${BACKEND_IMAGE:-ghcr.io/jackpoll-org/backend:latest@sha256:e41b213f137829a0fcc7c6c0b9961e9a2975a77771cd179483613e7016caaf20}
     restart: unless-stopped
     stop_grace_period: 30s
     logging: *default-logging
