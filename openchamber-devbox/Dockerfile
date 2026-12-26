@@ -3,7 +3,7 @@
 FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 # renovate: datasource=github-releases depName=jdx/mise
-ARG MISE_VERSION=2026.12.5
+ARG MISE_VERSION=2026.12.19
 ARG UID=1000
 ARG GID=1000
 
