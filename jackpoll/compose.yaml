@@ -37,7 +37,7 @@ services:
       - egress
 
   frontend:
-    image: ${FRONTEND_IMAGE:-ghcr.io/jackpoll-org/frontend:latest@sha256:e342a9b91f75545412846f7919d3ff17fbead3cde0c5f5e89f1a7d34ee95e9ca}
+    image: ${FRONTEND_IMAGE:-ghcr.io/jackpoll-org/frontend:latest@sha256:fa70a756e64cf692030a614c9ed00fd75c88388a3afaba456b0dd26553170274}
     restart: unless-stopped
     logging: *default-logging
     environment:
